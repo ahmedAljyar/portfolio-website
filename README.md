@@ -1,6 +1,6 @@
-#Welcome to My Portfolio
+# Welcome to My Portfolio
 
-##About Me
+## About Me
 
 I'm Ahmed Yehia, a Front-End Web Developer. This website showcases some of my projects and the work I've built.
 
