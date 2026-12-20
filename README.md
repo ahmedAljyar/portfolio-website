@@ -6,4 +6,4 @@ I'm Ahmed Yehia, a Front-End Web Developer. This website showcases some of my pr
 
 I have experience with HTML, CSS, and JavaScript, and practical knowledge of React. I also use modern development tools such as Git, GitHub, and npm.
 
-I'm currently looking for an opportunity to work alongside a professional development team, contribute to real-world projects, and continue growing my practical skills.
+I'm currently looking for an opportunity to work with a professional development team, contribute to real-world projects, and continue growing my practical skills.
